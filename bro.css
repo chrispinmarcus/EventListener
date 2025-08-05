@@ -1,0 +1,12 @@
+#myBox{
+    background-color: lightblue;
+    width: 200px;
+    height:500;
+    font-size: 7.5rem;
+    overflow: hidden;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+
+}

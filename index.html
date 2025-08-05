@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events Handling</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div id="box">
+        <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. 
+            Sapiente rem excepturi veniam vero dolore odio quos deserunt a, 
+            reprehenderit quae sed accusamus magni at illo, 
+            provident consectetur blanditiis ab expedita!
+        </p>
+
+    </div>
+    <script>
+        const boxDiv = document.getElementById("box");
+        function handleBoxClick(e){
+            alert('Hey, dcode!');
+        }
+        boxDiv.addEventListener('dblclick',handleBoxClick);
+
+        boxDiv.addEventListener('click',(e)=>{
+            alert("😊 Hey there! Just a gentle reminder to smile today — you look amazing when you do! 💛");
+
+        })
+    </script>
+</body>
+</html>
